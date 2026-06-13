@@ -1,0 +1,7 @@
+# gitignore mock
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+venv/
+.env
